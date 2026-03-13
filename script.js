@@ -8,7 +8,7 @@ async function getData() {
         let html = ''
         data.forEach(e=>
            { html+=`<div class="flag" data-country-name="${e.name}>
-            <img src="${e.flags.png}" alt="flag-img">
+           <img src="${e.flags.png}"  alt="flag-img">
             <div>
                 <h3>${e.name}</h3>
                 <p>Population: <strong>${e.population}</strong></p>
@@ -46,7 +46,7 @@ async function getData() {
                 let html = ''
                 filtered.forEach(e=>{
                      html+=`<div class="flag" data-country-name="${e.name}">
-            <img class="${e.flags.png}" src="" alt="flag-img">
+            <img src="${e.flags.png}" alt="flag-img">
             <div>
                 <h3>${e.name}</h3>
                 <p>Population: <strong>${e.population}</strong></p>
